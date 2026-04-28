@@ -17,11 +17,11 @@ export function Hero() {
           className="md:col-span-3 flex flex-col justify-center pr-12 py-20"
         >
           <h1 className="cursive text-[80px] md:text-[110px] leading-[0.9] font-light mb-10">
-            The Art of<br />
-            <span className="pl-16 md:pl-28 inline-block">Precision.</span>
+            Defined by<br />
+            <span className="pl-16 md:pl-28 inline-block">Excellence.</span>
           </h1>
           <p className="text-lg opacity-80 max-w-[400px] leading-relaxed font-light mb-12">
-            Luxury nail artistry tailored to your unique aesthetic. Experience the intersection of elegance and creative expression in our private studio.
+            Bespoke engineering and elite lifestyle management for the discerning individual. Experience the Prime Society standard of luxury and performance.
           </p>
           <div className="flex gap-8">
             <a 

@@ -11,16 +11,16 @@ export function Services() {
     <section id="services" className="py-32 px-10 border-t border-studio-line">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row gap-10 items-end">
         <div className="flex-1 border-t border-studio-line-strong pt-6">
-          <h3 className="uppercase-label mb-2">Sculpted</h3>
-          <p className="serif text-3xl">Structured Gel</p>
+          <h3 className="uppercase-label mb-2">Engineering</h3>
+          <p className="serif text-3xl">Maritime Design</p>
         </div>
         <div className="flex-1 border-t border-studio-line-strong pt-6">
-          <h3 className="uppercase-label mb-2">Creative</h3>
-          <p className="serif text-3xl">Hand-Painted Art</p>
+          <h3 className="uppercase-label mb-2">Concierge</h3>
+          <p className="serif text-3xl">Lifestyle Ops</p>
         </div>
         <div className="flex-1 border-t border-studio-line-strong pt-6">
-          <h3 className="uppercase-label mb-2">Classic</h3>
-          <p className="serif text-3xl">Russian Mani</p>
+          <h3 className="uppercase-label mb-2">Legacy</h3>
+          <p className="serif text-3xl">The Society</p>
         </div>
       </div>
 

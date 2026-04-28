@@ -374,8 +374,8 @@ function setBodyFinish(val) {
 // ─────────────────────────────────────────
 const fleet = [
   { 
-    id: 'water-wheels-i', 
-    name: 'Water Wheels Series I', 
+    id: 'prime-series-i', 
+    name: 'Prime Series I', 
     meta: 'Flagship Edition',
     url: 'https://dl.dropboxusercontent.com/scl/fi/g6youyhbe232lwlyretkj/yacht.glb?rlkey=up19h5u4t6b23kf5hhpnkwnjg&st=n7psvv0t&raw=1',
     yOffset: 0
@@ -388,8 +388,8 @@ const fleet = [
     yOffset: -0.4 
   },
   { 
-    id: 'water-wheels-iv', 
-    name: 'Water Wheels IV Stealth', 
+    id: 'prime-series-iv', 
+    name: 'Prime Series IV Stealth', 
     meta: 'Performance Pursuit',
     url: 'https://dl.dropboxusercontent.com/scl/fi/2z85f5tta57siwuse394i/yacht_iv.glb?rlkey=rmshe8oqevd1mfl408p9p9fw3&st=ws4jruhx&raw=1',
     yOffset: -0.3

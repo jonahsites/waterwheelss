@@ -12,17 +12,10 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-16 mb-24">
           <div className="md:col-span-2">
             <div className="flex items-center gap-4 mb-8">
-               <div className="w-12 h-12 flex items-center justify-center overflow-hidden">
-                 <img 
-                   src="https://www.image2url.com/r2/default/images/1776859192714-c991d6ef-378d-4004-97ef-d0074df81a10.png" 
-                   alt="Hailey's Logo" 
-                   className="w-full h-full object-contain invert"
-                 />
-               </div>
-               <span className="serif text-2xl tracking-widest uppercase">Hailey's Studio</span>
+               <span className="serif text-2xl tracking-widest uppercase">Prime Society Group</span>
             </div>
             <p className="text-studio-muted text-sm max-w-sm leading-loose font-light mb-10">
-              Transforming self-care into a curated art form. Located in the heart of the design district, we specialize in monochrome aesthetics and healthy nail integrity.
+              Transforming the standard of luxury into a bespoke experience. Focused on maritime excellence, elite concierge services, and high-performance lifestyle engineering.
             </p>
             <div className="flex gap-6">
               <a href="#" className="h-10 w-10 border border-studio-white/10 rounded-full flex items-center justify-center hover:border-studio-white transition-colors">
@@ -71,7 +64,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-studio-white/5 italic text-[10px] text-studio-muted gap-4">
-          <p>© 2026 HAILEY'S NAIL ART STUDIO. ALL RIGHTS RESERVED.</p>
+          <p>© 2026 PRIME SOCIETY GROUP. ALL RIGHTS RESERVED.</p>
           <div className="flex gap-8">
              <a href="#" className="hover:text-studio-white transition-colors">Privacy Policy</a>
              <a href="#" className="hover:text-studio-white transition-colors">Terms of Service</a>

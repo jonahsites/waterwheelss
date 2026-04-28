@@ -14,14 +14,7 @@ export function Navbar() {
     <nav className="fixed top-0 left-0 w-full z-50 bg-studio-black/90 backdrop-blur-sm border-b border-studio-line">
       <div className="max-w-7xl mx-auto px-10 h-24 flex items-center justify-between">
         <a href="/" className="flex items-center gap-4 group">
-          <div className="w-12 h-12 flex items-center justify-center overflow-hidden">
-             <img 
-               src="https://www.image2url.com/r2/default/images/1776859192714-c991d6ef-378d-4004-97ef-d0074df81a10.png" 
-               alt="Hailey's Logo" 
-               className="w-full h-full object-contain invert"
-             />
-          </div>
-          <span className="serif text-2xl tracking-[1px] hidden sm:block">Hailey's</span>
+          <span className="serif text-2xl tracking-[1px] hidden sm:block uppercase">Prime Society</span>
         </a>
 
         {/* Desktop Nav */}
